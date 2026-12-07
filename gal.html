@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<head><title>Green Earth</title></head>
+
+<style>
+.menu {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+flex-wrap: wrap;
+background-color: rgb(131, 212, 131);
+padding: 20px;
+border-radius: 12px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.menu a {
+display: block;
+background-color: rgb(63, 99, 54);
+color: #ffffff;
+padding: 12px 20px;
+text-decoration-style: none;
+border-radius: 6px;
+border: solid;
+transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-item {
+position: relative;
+}
+
+.menu a:hover {
+background-color:#c7ffbf;
+color: #000000;
+transform: translateY(-3px);
+}
+
+.submenu {
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+min-width: 150px;
+background-color:rgb(131, 212, 131);
+padding: 8px;
+border-radius: 8px;
+z-index: 10;
+}
+
+.menu-item:hover .submenu {
+display: block;
+}
+
+.submenu a {
+background-color:rgb(63, 99, 54);
+margin: 5px 0;
+border-radius: 5px;
+}
+
+.submenu a:hover {
+background-color:#c7ffbf;
+transform: translateX(5px);
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: rgb(211, 255, 211);
+}
+
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("earth.jpeg");
+  height: 30%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.carousel {
+  margin: 24px auto;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  gap: 0.5em;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  animation: spin 15s infinite linear;
+  padding-right: 0.5em;
+}
+
+.card img {
+  width: 300px;
+  height: 200px;
+  display: block;
+}
+
+.card {
+  flex: 0 0 5em;
+  padding: 0.5em;
+  align-content: center;
+}
+
+@keyframes spin {
+  from {translate: 0;}
+  to {translate: -100%;}
+}
+
+.row {
+  margin: 24px auto;
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  justify-content: center;
+  align-items: center;
+  gap: 25px
+
+}
+
+.hey {
+            height: 200px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: 0 2px 2px;
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+}
+
+.harley {
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 200px);
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+}
+
+.harley:hover > :not(:hover){
+            filter: blur(5px);
+            filter: grayscale(100%);
+}
+
+.hey:hover{
+            filter: grayscale(0%);
+}
+
+</style>
+
+<body>
+
+    <div class="hero-image">
+        <div class="hero-text">
+            <h1 style="font-size:50px">GREEN EARTH</h1>
+            <p><i>LOVE NATURE. PROTECT THE PLANET. SECURE OUR FUTURE.</i></p>
+    </div>
+    </div>
+
+        <nav class="menu">
+
+            <a href="finalexamsantos.html">Home</a>
+
+<div class="menu-item">
+            <a href="abt.html">About</a>
+            <div class="submenu">
+<a href="abt.html">Our Planet</a>
+<a href="bio.html">Biodiversity</a>
+<a href="cli.html">Climate Change</a>
+</div>
+</div>
+            <a href="inv.html">Environmental Tips</a>
+            <a href="gal.html">Gallery</a>
+            <a href="con.html">Contact</a>  
+        </nav>  
+
+        <center>
+<br>
+          <img src="logo.png">
+<br>
+<h2>Our Gallery</h2>
+
+        <div class="harley">
+            <img class="hey" src="earth.jpeg">
+            <img class="hey" src="earth2.jpeg">
+            <img class="hey" src="river.jpeg">
+            <img class="hey" src="importance.jpeg">
+            <img class="hey" src="green.jpeg">
+            <img class="hey" src="gal.jpeg">
+        </div>
+
+</center>
+
+<hr>
+
+<div class="carousel">
+<div class="group">
+    <div class="card"><img src="importance.jpeg"></div>
+    <div class="card"><img src="river.jpeg"></div>
+    <div class="card"><img src="green.jpeg"></div>
+    <div class="card"><img src="earth.jpeg"></div>
+    <div class="card"><img src="earth2.jpeg"></div>
+</div>
+<div aria-hidden class="group">
+    <div class="card"><img src="importance.jpeg"></div>
+    <div class="card"><img src="river.jpeg"></div>
+    <div class="card"><img src="green.jpeg"></div>
+    <div class="card"><img src="earth.jpeg"></div>
+    <div class="card"><img src="earth2.jpeg"></div>
+</div>
+</div>
+</div>
+
+</body>
+
+</html>
